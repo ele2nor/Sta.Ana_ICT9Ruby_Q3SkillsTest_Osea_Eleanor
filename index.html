@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Registration Page</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: linear-gradient(to right, #e6f7ff, #fef6ff);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background: white;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.logo {
+    font-weight: bold;
+    color: #6c9bcf;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #555;
+    font-size: 14px;
+}
+
+.nav-buttons .create-btn {
+    background: #6c9bcf;
+    color: white;
+    padding: 7px 14px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+/* CENTER SECTION */
+.hero {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+/* CARD */
+.registration-card {
+    background: white;
+    width: 420px;
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+    text-align: center;
+}
+
+/* Profile Circle */
+.profile-placeholder {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background: #f0f6ff;
+    margin: 0 auto 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    color: #888;
+}
+
+input[type="file"] {
+    margin-bottom: 10px;
+}
+
+.upload-btn {
+    background: #6c9bcf;
+    color: white;
+    border: none;
+    padding: 6px 14px;
+    border-radius: 20px;
+    cursor: pointer;
+    margin-bottom: 20px;
+    font-size: 13px;
+}
+
+h1 {
+    color: #6c9bcf;
+    margin-bottom: 10px;
+}
+
+.instructions {
+    font-size: 13px;
+    color: #777;
+    margin-bottom: 20px;
+}
+
+/* FORM */
+form {
+    text-align: left;
+}
+
+label {
+    font-size: 13px;
+    display: block;
+    margin-top: 10px;
+}
+
+input {
+    width: 100%;
+    padding: 8px;
+    margin-top: 4px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    font-size: 13px;
+}
+
+.row {
+    display: flex;
+    gap: 10px;
+}
+
+.row div {
+    flex: 1;
+}
+
+.terms {
+    margin-top: 15px;
+    font-size: 12px;
+}
+
+.submit-btn {
+    width: 100%;
+    margin-top: 18px;
+    padding: 10px;
+    background: #6c9bcf;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.submit-btn:hover {
+    opacity: 0.9;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    font-size: 12px;
+    color: #666;
+}
+</style>
+</head>
+
+<body>
+
+<nav class="navbar">
+    <div class="logo">LOGO</div>
+    <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Fare Matrix</a></li>
+        <li><a href="#">Schedule</a></li>
+        <li><a href="#">Help</a></li>
+    </ul>
+    <div class="nav-buttons">
+        <a href="#" class="create-btn">Create Account</a>
+    </div>
+</nav>
+
+<section class="hero">
+    <div class="registration-card">
+
+        <div class="profile-placeholder">
+            Profile
+        </div>
+
+        <input type="file">
+        <button class="upload-btn">Upload</button>
+
+        <h1>Register</h1>
+        <p class="instructions">
+            Fill in your details below to create your account.
+        </p>
+
+        <form>
+            <label>First Name</label>
+            <input type="text">
+
+            <label>Last Name</label>
+            <input type="text">
+
+            <div class="row">
+                <div>
+                    <label>Age</label>
+                    <input type="number">
+                </div>
+                <div>
+                    <label>Contact</label>
+                    <input type="text">
+                </div>
+            </div>
+
+            <label>Email</label>
+            <input type="email">
+
+            <label>Username</label>
+            <input type="text">
+
+            <label>Password</label>
+            <input type="password">
+
+            <div class="terms">
+                <input type="checkbox"> I agree to the terms. 
+            </div>
+
+            <button class="submit-btn">Create Account!</button>
+        </form>
+
+    </div>
+</section>
+
+<footer>
+    ELEANOR VICTORIA R. OSEA | 9-RUBY @2026
+</footer>
+
+</body>
+</html>
